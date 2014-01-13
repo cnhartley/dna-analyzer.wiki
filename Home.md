@@ -14,7 +14,7 @@ This program provides a graphical representation for DNA sequences, comparison b
 * [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
 * [Tentative Schedule](https://github.com/cnhartley/dna-analyzer/wiki/Schedule)
 
-This is an active project still in the initial research and conceptualization phase; and as such, this content is subject to change at any time.
+_This is an active project still in the initial research and conceptualization phase; and as such, this content is subject to change at any time._
 
 ***
 
