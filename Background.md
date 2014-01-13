@@ -1,6 +1,13 @@
-# Background
-## existing systems that perform similar tasks or use related technology
-## identification of the main methods, technologies, and tools to be used
+This section provides some background and research for the topic already conducted to identify a starting place to pick up from for this project.
+
+## Existing Tools
+Current existing systems that perform similar tasks or use related technologies of this project topic.
+
+## Main Methods
+Details identifying the main methods for this project.
+
+## Technologies and Tools Required
+A general list of the current technologies and tools that maybe required for this project.
 
 ***
 
