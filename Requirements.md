@@ -17,20 +17,20 @@ The main user interaction requirements for how the program may be used.
 ### Graphical User Interface (GUI):
 * Select whether to have two sequences visible or only a single sequence contained in the applications frame.
 * Nucleotide sequence panel:
-** Button to select the input file containing the nucleotide sequence found within the sequence display panel.
-** Visual representation of the entire nucleotide sequence
-** An expanded view of a highlighted portion from the full sequence, user selected, providing more details. These details include; the nucleotides within the region, the complement mRNA sequence, the corresponding codon sets per every three nucleotides in each of the three frame shifts, and the amino acid sequences from each start to stop codon pair visible within the highlighted section.
-** Extended tooltips for each of the visual components found within the nucleotide sequence. These tooltip provide further details to the nucleotides, codon sets, amino acids, and proteins when the user clicks.
+  * Button to select the input file containing the nucleotide sequence found within the sequence display panel.
+  * Visual representation of the entire nucleotide sequence
+  * An expanded view of a highlighted portion from the full sequence, user selected, providing more details. These details include; the nucleotides within the region, the complement mRNA sequence, the corresponding codon sets per every three nucleotides in each of the three frame shifts, and the amino acid sequences from each start to stop codon pair visible within the highlighted section.
+  * Extended tooltips for each of the visual components found within the nucleotide sequence. These tooltip provide further details to the nucleotides, codon sets, amino acids, and proteins when the user clicks.
 * Menu bar:
-** Input file selection
-** Close an opened nucleotide sequence
-** Close all sequences, if multiple are viewed
-** Exit the application
-** Generate a report of the selected input sequence
-** Generate a report of the comparison between two input sequences
-** Generate a PAM score for two input sequences
-** View one sequence or two in the applications window
-** Help for any content within the application
+  * Input file selection
+  * Close an opened nucleotide sequence
+  * Close all sequences, if multiple are viewed
+  * Exit the application
+  * Generate a report of the selected input sequence
+  * Generate a report of the comparison between two input sequences
+  * Generate a PAM score for two input sequences
+  * View one sequence or two in the applications window
+  * Help for any content within the application
 
 ## Outside Requirements
 The main non-functional requirements for the program; such as performance, hardware/software needs, privacy, and security.
