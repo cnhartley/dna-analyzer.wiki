@@ -4,7 +4,8 @@
 
 ***
 
-[Project Overview](https://github.com/cnhartley/dna-analyzer/wiki/Project-Overview)
+[Home](https://github.com/cnhartley/dna-analyzer/wiki/Home)
+| [Project Overview](https://github.com/cnhartley/dna-analyzer/wiki/Project-Overview)
 | [Background](https://github.com/cnhartley/dna-analyzer/wiki/Background)
 | [System and User Requirements](https://github.com/cnhartley/dna-analyzer/wiki/Requirements)
 | [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
