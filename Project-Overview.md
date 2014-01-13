@@ -4,7 +4,16 @@ This software package provides a graphical user interface (GUI) for representing
 The applications domain falls into both as an educational tool for visualizing nucleic acid sequences and their respective products when coding and reading them; as well as, adding in research pertaining to genetic similarities and analysis of evolutionary divergence and speciation.
 
 ## Goals and Objectives
-The goals and objectives for this program for the intended users.
+The goals and objectives for this program for the intended users are as follows:
+* Provide a GUI to visualize a nucleic acid sequence, both DNA and RNA.
+  * Display the sequence of nucleotides represented as a graphic, in the correct order. The display for DNA contains both strands of the molecule next to each other; ordered from its five-prime end (5’) to the three-prime end (3’) and vise versa 3’ to 5’ on its complement strand.
+  * For each strand of the input sequence, only one in the case of RNA, the visual display contains the corresponding transfer ribonucleic acid (tRNA) and messenger ribonucleic acid (mRNA).
+  * For each strand of the input sequence, only one in the case of RNA, the display contains the three possible frame-shifts of possible amino acids that can occur. These amino acids are the codon sequences comprised of three adjacent nucleotides within the macromolecule.
+* Allow the user to navigate through the display of the full sequence translated into an enlarged view of some portion of the selection by the user.
+* Load a specified file containing the desired nucleotide sequence in predefined format; utilizing modules for specific file formats allowing the user to select the appropriate file parser for their own sequence files.
+* Per the input sequence, loosely following biomimicry:
+  * Transcription process of DNA/RNA
+  * Translation process of DNA/RNA
 
 ## Audience
 Who the intended users are for this application.
