@@ -6,7 +6,7 @@ This program constitutes my senior project for graduating from [California Polyt
 **Author:** Christopher N. Hartley  
 **Adviser:** [Prof. Franz J. Kurfess](http://users.csc.calpoly.edu/~fkurfess/)
 
-This program provides a graphical representation for DNA sequences, comparison between sequences, and advanced analytically data pertaining to the DNA.
+This software provides a graphical user interface (GUI) for representing Deoxyribonucleic Acid (DNA) or Ribonucleic Acid (RNA) sequences. Modules that are included in this application are; PAM Score analysis and comparison between sequences, Amino Acids and Proteins that the sequence can manufacture, and extended details on those compounds in a user-friendly display.
 
 * [Project Overview](https://github.com/cnhartley/dna-analyzer/wiki/Project-Overview)
 * [Background](https://github.com/cnhartley/dna-analyzer/wiki/Background)
