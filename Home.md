@@ -14,9 +14,9 @@ This program provides a graphical representation for DNA sequences, comparison b
 
 ***
 
-[Project Overview](wiki/Project-Overview)
-| [Background](wiki/Background)
-| [System and User Requirements](wiki/Requirements)
-| [Experiments](wiki/Experiments)
-| [Tentative Schedule](wiki/Schedule)  
+[Project Overview](https://github.com/cnhartley/dna-analyzer/wiki/Project-Overview)
+| [Background](https://github.com/cnhartley/dna-analyzer/wiki/Background)
+| [System and User Requirements](https://github.com/cnhartley/dna-analyzer/wiki/Requirements)
+| [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
+| [Tentative Schedule](https://github.com/cnhartley/dna-analyzer/wiki/Schedule)  
 _**author:** Christopher N. Hartley, **adviser:** Prof. Franz J. Kurfess_
