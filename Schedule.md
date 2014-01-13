@@ -10,6 +10,7 @@ Estimated monthly plan for the whole duration of the project. The project should
 * January
 * February
 * March
+
 ### Spring Quarter 2014
 * April
 * May
