@@ -1,7 +1,7 @@
-A detailed project overview for this application.
+This software package provides a graphical user interface (GUI) for representing Deoxyribonucleic Acid (DNA) or Ribonucleic Acid (RNA) sequences. These sequences are loaded into the application through modules specific to the format of the input files containing the nucleotide sequence. Additional modules that are included within this initial distribution of the application are; a PAM score analyzer and comparison feature for two input sequences, an Amino Acid and Protein probability distribution for selected nucleotide sequences, and an extended details for those compounds manufactured from the macromolecule.
 
 ## Topic Domain
-The projects topic and domain.
+The applications domain falls into both as an educational tool for visualizing nucleic acid sequences and their respective products when coding and reading them; as well as, adding in research pertaining to genetic similarities and analysis of evolutionary divergence and speciation.
 
 ## Goals and Objectives
 The goals and objectives for this program for the intended users.
