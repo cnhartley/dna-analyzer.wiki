@@ -6,6 +6,15 @@ Estimated weekly or biweekly plan for the first quarter, Winter 2014.
 ## Monthly
 Estimated monthly plan for the whole duration of the project. The project should be completed withing the two quarter classes of CSC 491, Winter 2014, and CSC 492, Spring 2014.
 
+### Winter Quarter 2014
+* January
+* February
+* March
+### Spring Quarter 2014
+* April
+* May
+* June
+
 ## Milestones
 Major milestones that identify critical steps towards the completion of the proposed software.
 
