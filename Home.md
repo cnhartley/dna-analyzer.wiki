@@ -4,7 +4,7 @@ This program constitutes my senior project for graduating from [California Polyt
 
 **Project Title:** DNA Analyzer  
 **Author:** Christopher N. Hartley  
-**Adviser:** Prof. Franz J. Kurfess
+**Adviser:** [Prof. Franz J. Kurfess](http://users.csc.calpoly.edu/~fkurfess/)
 
 This program provides a graphical representation for DNA sequences, comparison between sequences, and advanced analytically data pertaining to the DNA.
 
