@@ -6,11 +6,11 @@ Welcome to the dna-analyzer wiki! This program constitutes my senior project for
 
 This program provides a graphical representation for DNA sequences, comparison between two sequences, and advanced analytically data pertaining to the DNA.
 
-* [Project Overview](Project-Overview)
-* [Background](Background)
-* [System and User Requirements](Requirements)
-* [Experiments](Experiments)
-* [Tentative Schedule](Schedule)
+* [Project Overview](https://github.com/cnhartley/dna-analyzer/wiki/Project-Overview)
+* [Background](https://github.com/cnhartley/dna-analyzer/wiki/Background)
+* [System and User Requirements](https://github.com/cnhartley/dna-analyzer/wiki/Requirements)
+* [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
+* [Tentative Schedule](https://github.com/cnhartley/dna-analyzer/wiki/Schedule)
 
 ***
 
