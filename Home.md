@@ -14,4 +14,9 @@ This program provides a graphical representation for DNA sequences, comparison b
 
 ***
 
-_[footer]_
+[Project Overview](wiki/Project-Overview)
+| [Background](wiki/Background)
+| [System and User Requirements](wiki/Requirements)
+| [Experiments](wiki/Experiments)
+| [Tentative Schedule](wiki/Schedule)  
+_**author:** Christopher N. Hartley, **adviser:** Prof. Franz J. Kurfess_
