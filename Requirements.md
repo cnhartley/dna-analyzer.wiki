@@ -1,8 +1,16 @@
-# System and User Requirements
-## main functionalities of the system (what does the system do)
-## main user interaction requirements (how is the system used)
-## main non-functional requirements (e.g. performance, hardware/software needs, privacy, security)
-## evaluation criteria for the above requirements (how can an evaluator determine that the implementation of system meets the requirements)
+The requirements for the system and for any intended users of this software.
+
+## Functionalities
+Defines the main functionalities of the application and provides details on what they do.
+
+## Interface Requirements
+The main user interaction requirements for how the program should be used.
+
+## Outside Requirements
+The main non-functional requirements for the program; such as performance, hardware/software needs, privacy, and security.
+
+## Evaluation
+The evaluation criteria for the above requirements for how an evaluator may determine that the implementation of software meets the proposed requirements.
 
 ***
 
