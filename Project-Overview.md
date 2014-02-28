@@ -16,7 +16,7 @@ The goals and objectives for this program for the intended users are as follows:
   * Translation process of DNA/RNA
 
 ## Audience
-Who the intended users are for this application.
+As the problem space for this project indicates, this software targets academic, research and professionals whose interests revolve around nucleotide sequences for analysis or comparison. Users will gain access to sequence statistics, grouping, amino acids produced, and proteins possibilities.
 
 ## Relevance
 Why is this interesting, and what contributions does it make.
@@ -29,4 +29,4 @@ Why is this interesting, and what contributions does it make.
 | [System and User Requirements](https://github.com/cnhartley/dna-analyzer/wiki/Requirements)
 | [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
 | [Tentative Schedule](https://github.com/cnhartley/dna-analyzer/wiki/Schedule)  
-_**author:** Christopher N. Hartley, **adviser:** Prof. Franz J. Kurfess_
+_**author:** Christopher N. Hartley, **advisor:** Prof. Franz J. Kurfess_
