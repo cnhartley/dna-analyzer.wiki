@@ -33,9 +33,11 @@ The main user interaction requirements for how the program may be used.
   * Help for any content within the application
 
 ## Outside Requirements
-The main non-functional requirements for the program; such as performance, hardware/software needs, privacy, and security.
+> The main non-functional requirements for the program; such as performance, hardware/software needs, privacy, and security.
 
-The software itself will not require much memory until a nucleotide sequence is loaded. Since some DNA sequences may be very long, [number], the application utilizes bit packing to compress the amount of memory actually required to hold the full sequences. More details on the method and implementation of the sequence packing is contained in the Methods section.
+After some initial research and project planning, this software requires several resources; since, the project has moved to a web-based application for multiple devices. Thus, a computer system to act as a web-accessible server with Apache 2.4 and MySQL database installed. These will provide the HTML5 and CSS3 web application pages to connected users. The server will need to be able to run the central DNA Analyzer server program for handling new sequences and performing any comparisons requested by the users.
+
+The software itself will not require much memory until a nucleotide sequence is loaded. Since some DNA sequences may be very long, 670 billion nucleotide base pairs, the application utilizes bit packing to compress the amount of memory actually required to hold the full sequences. More details on the method and implementation of the sequence packing is contained in the Methods section.
 
 ## Evaluation
 The evaluation criteria for the above requirements for how an evaluator may determine that the implementation of software meets the proposed requirements.
@@ -48,4 +50,4 @@ The evaluation criteria for the above requirements for how an evaluator may dete
 | [System and User Requirements](https://github.com/cnhartley/dna-analyzer/wiki/Requirements)
 | [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
 | [Tentative Schedule](https://github.com/cnhartley/dna-analyzer/wiki/Schedule)  
-_**author:** Christopher N. Hartley, **adviser:** Prof. Franz J. Kurfess_
+_**author:** Christopher N. Hartley, **advisor:** Prof. Franz J. Kurfess_
