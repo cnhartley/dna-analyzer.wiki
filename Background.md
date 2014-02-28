@@ -64,4 +64,4 @@ The programming language for this project is in Java to achieve platform indepen
 | [System and User Requirements](https://github.com/cnhartley/dna-analyzer/wiki/Requirements)
 | [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
 | [Tentative Schedule](https://github.com/cnhartley/dna-analyzer/wiki/Schedule)  
-_**author:** Christopher N. Hartley, **adviser:** Prof. Franz J. Kurfess_
+_**author:** Christopher N. Hartley, **advisor:** Prof. Franz J. Kurfess_
