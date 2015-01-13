@@ -13,5 +13,3 @@ This software provides a graphical user interface (GUI) for representing Deoxyri
 * [System and User Requirements](https://github.com/cnhartley/dna-analyzer/wiki/Requirements)
 * [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
 * [Tentative Schedule](https://github.com/cnhartley/dna-analyzer/wiki/Schedule)
-
-_This is an active project still in the initial research and conceptualization phase; and as such, this content is subject to change at any time._
