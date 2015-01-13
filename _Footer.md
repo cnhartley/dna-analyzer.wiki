@@ -1,4 +1,4 @@
-_This is an active project still in the initial research and conceptualization phase; and as such, this content is subject to change at any time._
+_**NOTE:** This is an active project still in the initial research and conceptualization phase; and as such, this content is subject to change at any time._
 
 ***
 
