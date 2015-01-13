@@ -1,3 +1,5 @@
+_This is an active project still in the initial research and conceptualization phase; and as such, this content is subject to change at any time._
+
 ***
 
 [Home](https://github.com/cnhartley/dna-analyzer/wiki/Home)
