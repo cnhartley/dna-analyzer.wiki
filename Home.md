@@ -6,10 +6,6 @@ This program constitutes my senior project for graduating from [California Polyt
 **Author:** Christopher N. Hartley  
 **Advisor:** [Prof. Franz J. Kurfess](http://users.csc.calpoly.edu/~fkurfess/)
 
-This software provides a graphical user interface (GUI) for representing Deoxyribonucleic Acid (DNA) or Ribonucleic Acid (RNA) sequences. Modules that are included in this application are; PAM Score analysis and comparison between sequences, Amino Acids and Proteins that the sequence can manufacture, and extended details on those compounds in a user-friendly display.
+This software provides a web-based graphical user interface (GUI) for representing Deoxyribonucleic Acid (DNA) or Ribonucleic Acid (RNA) sequences. Modules that are included in this application are; PAM Score analysis and comparison between sequences, Amino Acids and Proteins that the sequence can manufacture, and extended details on those compounds.
 
-* [Project Overview](https://github.com/cnhartley/dna-analyzer/wiki/Project-Overview)
-* [Background](https://github.com/cnhartley/dna-analyzer/wiki/Background)
-* [System and User Requirements](https://github.com/cnhartley/dna-analyzer/wiki/Requirements)
-* [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
-* [Tentative Schedule](https://github.com/cnhartley/dna-analyzer/wiki/Schedule)
+If you are interested in learning more about this web-application, please go to the [Introduction page](https://github.com/cnhartley/dna-analyzer/wiki/1. Introduction) which will guild you through the rest of this wiki.
