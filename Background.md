@@ -55,13 +55,3 @@ Details identifying the main methods for this project.
 
 ## Technologies and Tools Required
 The programming language for this project is in Java to achieve platform independence and limit compiling for different systems, specifically, Java SE JDK JavaSE-1.7 ([download here](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)).
-
-***
-
-[Home](https://github.com/cnhartley/dna-analyzer/wiki/Home)
-| [Project Overview](https://github.com/cnhartley/dna-analyzer/wiki/Project-Overview)
-| [Background](https://github.com/cnhartley/dna-analyzer/wiki/Background)
-| [System and User Requirements](https://github.com/cnhartley/dna-analyzer/wiki/Requirements)
-| [Experiments](https://github.com/cnhartley/dna-analyzer/wiki/Experiments)
-| [Tentative Schedule](https://github.com/cnhartley/dna-analyzer/wiki/Schedule)  
-_**author:** Christopher N. Hartley, **advisor:** Prof. Franz J. Kurfess_
